@@ -41,6 +41,9 @@ Read these before any data or AI project with a Saudi public-sector client.
 
 A simple way to remember it: PDPL covers personal data, NDMO covers how government data is managed and classified, and NCA covers security. Most real datasets touch all three.
 
+Tools:
+- [gulf-pii-scanner](https://github.com/usmanbilytica/gulf-pii-scanner): finds Saudi and UAE personal data (National ID, Iqama, Emirates ID, IBAN, mobile) in tables with check-digit validation, a first step for PDPL data classification.
+
 ## Arabic language models
 
 Open-weight model families from the region, on Hugging Face.
