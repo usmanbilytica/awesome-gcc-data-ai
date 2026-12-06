@@ -88,6 +88,10 @@ Asking business data questions in Arabic is one of the most requested AI use cas
 - [Vanna](https://github.com/vanna-ai/vanna): open-source framework for chatting with your SQL database.
 - [SQLCoder](https://github.com/defog-ai/sqlcoder): open models fine-tuned for Text-to-SQL.
 
+Calendars:
+- [hijridate](https://github.com/dralshehri/hijridate): converts between Gregorian and the Umm al-Qura Hijri calendar used officially in Saudi Arabia.
+- [gulf-date-dim](https://github.com/usmanbilytica/gulf-date-dim): a ready-made date dimension for BI with Hijri dates, each GCC country's weekend history, Saudi holidays and Ramadan flags, as CSV, SQL or pandas.
+
 ## Communities
 
 - [Hugging Face](https://huggingface.co): follow [2A2I](https://huggingface.co/2A2I), [OALL](https://huggingface.co/OALL) and the model teams above for Arabic AI releases.
