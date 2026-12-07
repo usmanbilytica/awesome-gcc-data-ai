@@ -43,6 +43,7 @@ A simple way to remember it: PDPL covers personal data, NDMO covers how governme
 
 Tools:
 - [gulf-pii-scanner](https://github.com/usmanbilytica/gulf-pii-scanner): finds Saudi and UAE personal data (National ID, Iqama, Emirates ID, IBAN, mobile) in tables with check-digit validation, a first step for PDPL data classification.
+- [zatca-qr-lint](https://github.com/usmanbilytica/zatca-qr-lint): checks ZATCA e-invoice QR codes in bulk for byte-length, encoding, VAT number, timestamp and amount mistakes.
 
 ## Arabic language models
 
@@ -75,6 +76,7 @@ Tips from practice:
 - [MARBERT](https://github.com/UBC-NLP/marbert): BERT models trained on dialectal Arabic and MSA, strong on social media text.
 - [PyArabic](https://github.com/linuxscout/pyarabic): small, dependable helpers for Arabic text (diacritics, normalisation, tokenising).
 - [klaam](https://github.com/ARBML/klaam): Arabic speech recognition and text-to-speech from ARBML.
+- [arabic-name-match](https://github.com/usmanbilytica/arabic-name-match): matches person names across Arabic and English spellings (KYC, patient records, master data), with a labelled benchmark.
 
 For classification, an Arabic encoder such as AraBERT or MARBERT is often cheaper and as accurate as a large generative model.
 
