@@ -89,6 +89,7 @@ Asking business data questions in Arabic is one of the most requested AI use cas
 - [sqlglot](https://github.com/tobymao/sqlglot): translates SQL between dialects, useful when your gold queries and your warehouse differ.
 - [Vanna](https://github.com/vanna-ai/vanna): open-source framework for chatting with your SQL database.
 - [SQLCoder](https://github.com/defog-ai/sqlcoder): open models fine-tuned for Text-to-SQL.
+- [qiyas](https://github.com/usmanbilytica/qiyas): a small semantic layer that compiles metric definitions into SQL that cannot double count (fan and chasm traps), with English and Arabic (RTL) reports. Giving an LLM measures instead of raw joins removes a whole class of wrong answers.
 
 Calendars:
 - [hijridate](https://github.com/dralshehri/hijridate): converts between Gregorian and the Umm al-Qura Hijri calendar used officially in Saudi Arabia.
