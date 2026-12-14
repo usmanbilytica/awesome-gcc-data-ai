@@ -23,6 +23,7 @@ Curated by [Usman Ahmad](https://github.com/usmanbilytica), Co-Founder & Global 
 - [Saudi Open Data Portal](https://open.data.gov.sa): the national open data platform, run under SDAIA, with datasets from government entities.
 - [GASTAT](https://www.stats.gov.sa): General Authority for Statistics, the official source for national statistics.
 - [SDAIA](https://sdaia.gov.sa): Saudi Data and AI Authority, the national data and AI regulator.
+- [Saudi Arabia AI Statistics 2026](https://github.com/saudiwe/saudi-arabia-ai-statistics-2026): official Saudi AI-economy indicators (registrations, adoption, talent) from Ministry of Commerce, SDAIA and GASTAT; CSV/JSON, CC BY 4.0, DOI 10.5281/zenodo.25190857.
 
 ### United Arab Emirates
 - [Bayanat](https://bayanat.ae): the UAE's official open data portal, with federal and emirate-level datasets.
